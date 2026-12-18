@@ -1,6 +1,6 @@
 {
   "title": "Calibrated uncertainty for drug repurposing via conformal prediction on the Open Targets knowledge graph — replication code",
-  "description": "Replication code and analysis outputs for the first application of conformal prediction to knowledge-graph-based drug repurposing. Includes XGBoost and GraphSAGE models, marginal and Mondrian conformal prediction calibration, feature ablation, and case study analyses on 6.4 million drug-disease pairs from the Open Targets Platform release 26.03.",
+  "description": "Correction notice (18 December 2026): this code contains label leakage and the results it produces should not be relied on; see the notice on the accompanying preprint (10.5281/zenodo.19640194). Code and analysis outputs for conformal prediction on drug-disease indication prediction from Open Targets. Includes XGBoost and GraphSAGE models, marginal and Mondrian conformal prediction calibration, feature ablation, and case study analyses on 6.4 million drug-disease pairs from the Open Targets Platform release 26.03.",
   "creators": [
     {
       "name": "Farquhar, Hayden",

@@ -2,19 +2,15 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19639461.svg)](https://doi.org/10.5281/zenodo.19639461)
 
-Replication code and processed outputs for:
+> **Correction notice (18 December 2026).** This code contains label leakage and the results it produces should not be relied on. Clinical-trial evidence determines which drug-disease pairs enter the dataset and feeds the `n_targets` feature, all features come from a single 2026 Open Targets release, and the test set is not a prospective set of 2023-2025 approvals (46 of its 84 positives are Phase 3 indications). In an approximate re-analysis with the clinical-evidence leak removed, test AUROC fell from 0.906 to about 0.83, and to about 0.78 without the undated literature score. The reported 91.1% coverage is 96.9% for non-indications and 61.9% for true indications. The project has been stopped and no corrected version will be issued. Details are in the notice on the preprint record: https://doi.org/10.5281/zenodo.19640194
+
+Code and processed outputs for:
 
 > Farquhar H. Calibrated uncertainty for computational drug repurposing via conformal prediction on the Open Targets knowledge graph. 2026.
 
 ## Overview
 
-This repository provides the full analysis pipeline for the first application of conformal prediction to knowledge-graph-based drug repurposing. Using 6.4 million drug-disease pairs from the Open Targets Platform (release 26.03), we demonstrate that split conformal prediction achieves valid coverage guarantees on temporally held-out 2023-2025 drug approvals.
-
-**Key results:**
-- XGBoost test AUROC: 0.906 (95% CI: 0.874-0.933)
-- Marginal CP coverage at 90% nominal: 91.1% (CI: 88.5-93.5%)
-- Mondrian CP maintains group-conditional coverage across 7 therapeutic areas (87.8-100%)
-- Exchangeability not rejected (permutation p = 0.514)
+This repository holds the analysis pipeline for conformal prediction on drug-disease indication prediction, using 6.4 million drug-disease pairs from the Open Targets Platform (release 26.03). It is kept for the record only. The results originally listed here (test AUROC 0.906; 91.1% marginal coverage) are affected by the label leakage described in the notice above and have been removed from this page.
 
 ## Repository Structure
 
